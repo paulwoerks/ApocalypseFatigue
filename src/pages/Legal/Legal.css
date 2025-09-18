@@ -1,0 +1,24 @@
+.info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.info-headline {
+    text-align: left;
+}
+
+.info-contact {
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .info {
+        grid-template-columns: 1fr;
+    }
+
+    .info-contact {
+        text-align: left;
+    }
+}

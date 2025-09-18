@@ -1,0 +1,46 @@
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    gap: 15px;
+
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+header .logo {
+    width: 30px;
+    height: auto;
+    color: var(--text-color);
+}
+
+header .logo :hover {
+    color: var(--color-primary);
+}
+
+.header-title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+header .nav-wrapper {
+    flex: 1;
+    /* nimmt den gesamten Platz zwischen Logo und Select */
+    display: flex;
+    justify-content: flex-end;
+    /* Navbar-Links beginnen links */
+}
+
+@media (max-width: 768px) {
+    footer {
+        padding: 0 15px;
+    }
+}

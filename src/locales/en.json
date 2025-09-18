@@ -1,0 +1,94 @@
+{
+    "nav": {
+        "work": "Work",
+        "exhibition": "Apocalypse Fatique",
+        "cta": "Tickets",
+        "contact": "Contact",
+        "legalnotice": "Legal Notice",
+        "privacy": "Privacy Policy",
+        "notfound": "404",
+        "menu": "Menu"
+    },
+    "exhibition": {
+        "opening": "Opening",
+        "friday": "Friday",
+        "exhibition": "Exhibition",
+        "artist": "Artist",
+        "starring": "Starring",
+        "cinematography": "Cinematography",
+        "digital_art": "Digital Art",
+        "sound_music": "Sound & Music",
+        "photos": "Photos",
+        "website": "Website"
+    },
+    "notfound": {
+        "headline": "Oops, wrong way.",
+        "text": "There aren't even lights in here ...",
+        "button": "go home"
+    },
+    "contact": {
+        "contact": "Contact",
+        "name": "Full Name",
+        "email": "Email",
+        "request": "Request",
+        "submit": "Submit",
+        "sending": "sending ...",
+        "send_success": "Message sent successfully.",
+        "send_error": "Sending failed. Please try again later."
+    },
+    "privacy": {
+        "headline": "Privacy",
+        "disclaimer": "Privacy Policy",
+        "paragraph": "Privacy Policy in accordance with Articles 12–14 GDPR in conjunction with Sections 13, 14 BDSG",
+        "responsible": "Responsible for Data Processing",
+        "items": {
+            "1": {
+                "title": "01 – Use of the Website",
+                "body": "The use of our website is generally possible without providing personal data. Where personal data (e.g., name, address, or email addresses) is collected, this is done on a voluntary basis. These data will not be passed on to third parties without your explicit consent."
+            },
+            "2": {
+                "title": "02 – Umami Web Analytics",
+                "body": "Our website uses Umami, a privacy-friendly web analytics tool. Only anonymized data is collected, which does not allow conclusions to be drawn about your person. Umami does not require cookies and collects only essential information to improve our website. No data is shared with third parties."
+            },
+            "3": {
+                "title": "03 – Data Security",
+                "body": "We take appropriate technical and organizational measures to protect your data from unauthorized access, loss, or misuse. However, complete security of data transmission over the Internet cannot be guaranteed."
+            },
+            "4": {
+                "title": "04 – Use of Contact Information",
+                "body": "The use of contact data published within the scope of the imprint obligation by third parties for the purpose of sending unsolicited advertising and informational materials is not permitted. The operators of the pages expressly reserve the right to take legal action in the event of unsolicited advertising information, such as spam emails."
+            },
+            "5": {
+                "title": "05 – Users’ Rights",
+                "body": "Users have the right to information, correction, or deletion of their personal data, as well as the right to restrict processing or object to data collection. Please direct any requests to the responsible party indicated in this policy."
+            },
+            "6": {
+                "title": "06 – Changes to the Privacy Policy",
+                "body": "We reserve the right to update or change this privacy policy at any time. Changes will be published on the website, and continued use of the website constitutes acceptance of the updated terms."
+            }
+        }
+    },
+    "legalnotice": {
+        "paragraph": "Information pursuant to § 5 TMG (German Telemedia Act)",
+        "disclaimer": "Disclaimer",
+        "responsible": "Responsible for Content",
+        "items": {
+            "1": {
+                "title": "01 – Liability for Content",
+                "body": "The contents of our pages were created with the greatest care. However, we cannot guarantee the accuracy, completeness or timeliness of the content. As a service provider, we are responsible for our own content on these pages under the general laws pursuant to § 7 (1) TMG. Under §§ 8 to 10 TMG, we are not obligated to monitor transmitted or stored third-party information or to investigate circumstances indicating unlawful activity. Obligations to remove or block the use of information under general laws remain unaffected. Liability in this regard is only possible from the time of knowledge of a specific infringement. Upon becoming aware of such infringements, we will remove the content immediately."
+            },
+            "2": {
+                "title": "02 – Liability for Links",
+                "body": "Our offer contains links to external websites of third parties, the contents of which we have no control over. Therefore, we cannot assume any liability for these external contents. The respective provider or operator of the sites is always responsible for the contents of the linked pages. The linked pages were checked for possible legal violations at the time of linking; unlawful content was not recognizable at that time. However, permanent monitoring of the linked pages is unreasonable without specific indications of a violation. If we become aware of legal infringements, we will remove such links immediately."
+            },
+            "3": {
+                "title": "03 – Copyright",
+                "body": "The content and works created by the site operator on these pages are subject to German copyright law. Duplication, editing, distribution and any kind of use outside the limits of copyright require the written consent of the respective author or creator. Downloads and copies of this page are permitted only for private, non-commercial use. Insofar as the content on this site was not created by the operator, the copyrights of third parties are respected and third-party content is marked as such. Should you nevertheless become aware of a copyright infringement, please inform us accordingly. Upon notification of infringements, we will remove such content immediately."
+            },
+            "4": {
+                "title": "04 – Data Protection",
+                "body": "The use of our website is generally possible without providing personal data. Where personal data (for example name, address or email addresses) is collected on our pages, this is done, as far as possible, on a voluntary basis. This data will not be passed on to third parties without your express consent. We point out that data transmission on the Internet (e.g. communication by email) can have security gaps. Complete protection of data against access by third parties is not possible. The use of contact data published within the scope of the imprint obligation by third parties for the purpose of sending unsolicited advertising and information materials is hereby expressly contradicted. The operators of the pages expressly reserve the right to take legal action in the event of unsolicited advertising information, such as spam emails."
+            }
+        }
+    }
+}

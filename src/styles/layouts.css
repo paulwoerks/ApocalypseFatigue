@@ -1,0 +1,112 @@
+/* =====================
+   Grid Layouts
+===================== */
+
+/* 1–3 Spalten, Standard */
+
+.l-grid {
+    display: grid;
+    max-width: 1050px;
+    gap: 1rem;
+    height: 100%;
+}
+
+.l-grid--1 {
+    grid-template-columns: 1fr;
+    display: grid;
+    max-width: 1050px;
+    gap: 1rem;
+    height: 100%;
+
+}
+
+.l-grid--2 {
+    grid-template-columns: 1fr 1fr;
+    display: grid;
+    max-width: 1050px;
+    gap: 1rem;
+}
+
+.l-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    max-width: 1050px;
+    gap: 1rem;
+    height: 100%;
+}
+
+.l-grid-item {
+    display: flex;
+    flex-direction: column;
+    /* 👈 makes children stack vertically */
+    align-items: flex-start;
+    /* left-align the text */
+    justify-content: center;
+    /* center vertically inside the grid cell */
+}
+
+.l-grid-item--center {
+    display: flex;
+    flex-direction: column;
+    /* falls mehrere Elemente gestapelt werden */
+    justify-content: center;
+    /* vertikal zentrieren */
+    align-items: center;
+    /* horizontal zentrieren */
+    height: 100%;
+    /* damit es die volle Höhe des Containers einnimmt */
+    text-align: center;
+    /* optional, wenn Text zentriert werden soll */
+}
+
+.l-grid-item--bottom {
+    display: flex;
+    flex-direction: column;
+    /* falls du mehrere Elemente hast */
+    justify-content: flex-end;
+    /* alles nach unten schieben */
+    height: 100%;
+    /* damit es die volle Höhe des Grid-Items einnimmt */
+    padding-bottom: 60px;
+}
+
+.l-grid-item--media {
+    align-items: stretch;
+    justify-content: stretch;
+}
+
+.l-grid-item--media img {
+    max-height: 50%;
+    width: auto;
+    object-fit: cover;
+    display: block;
+}
+
+.l-grid--2-equal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    /* optionaler Abstand */
+    align-items: stretch;
+    /* sorgt dafür, dass beide Spalten gleich hoch sind */
+}
+
+.l-grid-item--stretch {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.l-grid-item--stretch img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+
+    .l-grid--3,
+    .l-grid--2 {
+        grid-template-columns: 1fr;
+    }
+}

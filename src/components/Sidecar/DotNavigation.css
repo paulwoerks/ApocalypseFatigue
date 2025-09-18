@@ -1,0 +1,22 @@
+.dot-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    border: 1px solid var(--text-color);
+    background: none;
+    padding: 0;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    background: var(--text-color);
+    transform: scale(1);
+}

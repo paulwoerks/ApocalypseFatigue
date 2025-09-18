@@ -1,0 +1,93 @@
+{
+    "nav": {
+        "exhibition": "Apocalypse Fatique",
+        "cta": "Tickets",
+        "contact": "Kontakt",
+        "legalnotice": "Impressum",
+        "privacy": "Datenschutz",
+        "notfound": "404",
+        "menu": "Menü"
+    },
+    "exhibition": {
+        "opening": "Vernisage",
+        "friday": "Freitag",
+        "exhibition": "Ausstellung",
+        "artist": "Künstlerin",
+        "starring": "Hauptdarstellerin",
+        "cinematography": "Videografie",
+        "digital_art": "Digitale Kunst",
+        "sound_music": "Ton & Musik",
+        "photos": "Fotos",
+        "website": "Webseite"
+    },
+    "notfound": {
+        "headline": "Oops, wrong way.",
+        "text": "There aren't even lights in here ...",
+        "button": "go home"
+    },
+    "contact": {
+        "contact": "Kontakt",
+        "name": "Vor- und Nachname",
+        "email": "Email",
+        "request": "Anfrage",
+        "submit": "Absenden",
+        "sending": "senden ...",
+        "send_success": "Nachricht wurde erfolgreich gesendet.",
+        "send_error": "Absenden fehlgeschlagen. Probiere es später erneut."
+    },
+    "privacy": {
+        "headline": "Datenschutz",
+        "disclaimer": "Datenschutzerklärung",
+        "paragraph": "Datenschutzerklärung gemäß Art. 12–14 DSGVO in Verbindung mit §§ 13, 14 BDSG",
+        "responsible": "Verantwortlich für die Datenverarbeitung",
+        "items": {
+            "1": {
+                "title": "01 – Nutzung der Website",
+                "body": "Die Nutzung unserer Website ist in der Regel ohne Angabe personenbezogener Daten möglich. Soweit personenbezogene Daten (z. B. Name, Adresse oder E-Mail-Adressen) erhoben werden, erfolgt dies auf freiwilliger Basis. Diese Daten werden ohne Ihre ausdrückliche Zustimmung nicht an Dritte weitergegeben."
+            },
+            "2": {
+                "title": "02 – Umami Webanalyse",
+                "body": "Unsere Website verwendet Umami, ein datenschutzfreundliches Web-Analyse-Tool. Es werden nur anonymisierte Daten erfasst, die keine Rückschlüsse auf Ihre Person zulassen. Umami benötigt keine Cookies und erhebt nur essentielle Informationen zur Verbesserung unserer Website. Eine Weitergabe der Daten an Dritte erfolgt nicht."
+            },
+            "3": {
+                "title": "03 – Datensicherheit",
+                "body": "Wir treffen angemessene technische und organisatorische Maßnahmen, um Ihre Daten vor unbefugtem Zugriff, Verlust oder Missbrauch zu schützen. Eine vollständige Sicherheit der Datenübertragung über das Internet kann jedoch nicht garantiert werden."
+            },
+            "4": {
+                "title": "04 – Nutzung von Kontaktdaten",
+                "body": "Die Nutzung von im Rahmen des Impressums veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien ist nicht gestattet. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, wie z. B. Spam-Mails, vor."
+            },
+            "5": {
+                "title": "05 – Rechte der Nutzer",
+                "body": "Nutzer haben das Recht auf Auskunft, Berichtigung oder Löschung ihrer personenbezogenen Daten sowie das Recht, die Verarbeitung einzuschränken oder der Datenerhebung zu widersprechen. Anfragen richten Sie bitte an den in dieser Erklärung angegebenen Verantwortlichen."
+            },
+            "6": {
+                "title": "06 – Änderungen der Datenschutzerklärung",
+                "body": "Wir behalten uns das Recht vor, diese Datenschutzerklärung jederzeit zu aktualisieren oder zu ändern. Änderungen werden auf der Website veröffentlicht, und die fortgesetzte Nutzung der Website gilt als Zustimmung zu den aktualisierten Bedingungen."
+            }
+        }
+    },
+    "legalnotice": {
+        "paragraph": "Angaben gemäß § 5 TMG",
+        "disclaimer": "Haftungsausschluss",
+        "responsible": "Verantwortlich für den Inhalt",
+        "items": {
+            "1": {
+                "title": "01 – Haftung für Inhalte",
+                "body": "Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen."
+            },
+            "2": {
+                "title": "02 – Haftung für Links",
+                "body": "Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft; rechtswidrige Inhalte waren zu diesem Zeitpunkt nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen."
+            },
+            "3": {
+                "title": "03 – Urheberrecht",
+                "body": "Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet und Inhalte Dritter als solche gekennzeichnet. Sollten Sie dennoch auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen."
+            },
+            "4": {
+                "title": "04 – Datenschutz",
+                "body": "Die Nutzung unserer Webseite ist in der Regel ohne Angabe personenbezogener Daten möglich. Soweit auf unseren Seiten personenbezogene Daten (beispielsweise Name, Anschrift oder E-Mail-Adressen) erhoben werden, erfolgt dies, soweit möglich, stets auf freiwilliger Basis. Diese Daten werden ohne Ihre ausdrückliche Zustimmung nicht an Dritte weitergegeben. Wir weisen darauf hin, dass die Datenübertragung im Internet (z. B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich. Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit ausdrücklich widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-Mails, vor."
+            }
+        }
+    }
+}

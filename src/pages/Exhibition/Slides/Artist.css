@@ -1,0 +1,17 @@
+.artist .l-grid-item--image {
+    display: flex;
+    justify-content: center;
+    /* horizontal zentrieren */
+    align-items: center;
+    /* vertikal zentrieren */
+}
+
+.artist .l-grid-item--image img {
+    width: auto;
+    /* proportional skalieren */
+    max-height: 500px;
+    /* maximale Höhe */
+    object-fit: cover;
+    /* Bild füllt den Container wie cover */
+    display: block;
+}

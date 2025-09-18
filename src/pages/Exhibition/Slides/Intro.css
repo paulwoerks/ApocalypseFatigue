@@ -1,0 +1,80 @@
+.intro h1 {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    font-size: 7rem;
+    line-height: 1em;
+}
+
+.intro h1 span {
+    font-size: var(--font-sz-xl);
+    line-height: 1em;
+}
+
+.intro h3,
+p {
+    margin: 5px 0;
+}
+
+.intro a {
+    text-decoration: none;
+}
+
+.intro a:hover {
+    text-decoration: none;
+}
+
+/* Grid am unteren Rand nur in Intro */
+.intro .l-grid--3 {
+    display: flex;
+    justify-content: space-between;
+    /* optional: Abstand zwischen Items */
+    align-items: flex-end;
+    /* alles unten ausrichten */
+    width: 100%;
+    margin-top: auto;
+    /* schiebt das Grid ans Ende */
+}
+
+.intro .l-grid--3 .l-grid-item--bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: left;
+    text-align: left;
+    height: auto;
+}
+
+/* Mobile / Umbruch */
+@media (max-width: 768px) {
+    .intro h1 {
+        font-size: 4em;
+    }
+
+    .intro .l-grid--3 {
+        flex-direction: column;
+        align-items: center;
+        /* zentriert die Grid-Items horizontal */
+        margin: 0;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .intro .l-grid--3 .l-grid-item--bottom {
+        width: 100%;
+        text-align: center;
+        /* zentriert alle Texte, auch <p> */
+        align-items: center;
+        /* zentriert die Flex-Kinder horizontal */
+        padding: 0;
+    }
+
+    .intro h2,
+    .intro p {
+        margin: 5px 0;
+    }
+}

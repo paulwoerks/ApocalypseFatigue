@@ -1,0 +1,68 @@
+.input-field {
+    position: relative;
+    margin-bottom: 1.5rem;
+    width: 100%;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+/* Gemeinsame Styles für Input und Textarea */
+.input-field input,
+.input-field textarea {
+    width: 100%;
+    padding: 0.5rem 0.25rem;
+    border: none;
+    border-bottom: 1px solid var(--text-color);
+    background: transparent;
+    font-size: 1rem;
+    resize: vertical;
+    /* textarea kann Höhe ändern, input ignoriert */
+}
+
+.input-field input:hover,
+.input-field textarea:hover {
+    border-bottom-color: var(--color-primary);
+}
+
+/* Fokus-Stil: keine blaue Umrandung, nur untere Linie ändern */
+.input-field input:focus,
+.input-field textarea:focus {
+    outline: none;
+    border-bottom-color: var(--text-color);
+}
+
+/* Label */
+.input-field label {
+    position: absolute;
+    top: 50%;
+    left: 0.25rem;
+    transform: translateY(-50%);
+    transition: all 0.2s ease;
+    font-size: 0.9rem;
+    color: var(--color-grey);
+    pointer-events: none;
+}
+
+/* Label wandert hoch bei Fokus oder wenn Text vorhanden */
+.input-field input:focus+label,
+.input-field input:not(:placeholder-shown)+label,
+.input-field textarea:focus+label,
+.input-field textarea:not(:placeholder-shown)+label {
+    top: -0.5rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--text-color);
+    text-transform: uppercase;
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+}
+
+/* Sternchen bei required */
+.input-field input:required+label::after,
+.input-field textarea:required+label::after {
+    content: " *";
+}
+
+/* Placeholder unsichtbar */
+.input-field input::placeholder,
+.input-field textarea::placeholder {
+    color: transparent;
+}

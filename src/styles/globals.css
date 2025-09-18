@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto:wdth@75&display=swap');
+
+
+/* =====================
+   Farb- und Theme-Variablen
+===================== */
+:root {
+  /* Colors */
+  /*--color-black: #182736; */
+  --color-black: #000;
+  --color-white: #F6F4EA;
+  --color-primary: #A3FFFF;
+  --color-grey: #969696;
+
+  --bg-color: var(--color-black);
+  --text-color: var(--color-white);
+
+  /* Font Families */
+  --font-sans: 'Roboto',
+    sans-serif;
+  --font-text: 'Roboto',
+    sans-serif;
+
+  /* Font Sizes */
+  --font-sz-s: 0.7rem;
+  --font-sz-sm: .85rem;
+  --font-sz-m: 1rem;
+  --font-sz-l: 1rem;
+  --font-sz-xl: 1.8rem;
+  --font-sz-xxl: 3rem;
+
+  /* Font Weights */
+  --font-wght-regular: 400;
+  --font-wght-bold: 700;
+
+  /* Sizes */
+  --header-height: 60px;
+  --footer-height: 60px;
+}
+
+/* =====================
+   Header/Footer/Text
+===================== */
+header {
+  color: var(--text-color);
+  font-size: var(--font-sz-s);
+  height: var(--header-height);
+}
+
+footer {
+  font-family: var(--font-mono);
+  font-size: var(--font-sz-s);
+  color: var(--text-color);
+  height: var(--footer-height);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: var(--font-wght-regular);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: var(--text-color);
+  background: var(--bg-color);
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =====================
+   Globale Elemente
+===================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-variation-settings:
+    "wdth" 75;
+  text-transform: uppercase;
+  font-weight: var(--font-wght-bold);
+  color: var(--text-color);
+}
+
+h1 {
+  font-size: var(--font-sz-xxl);
+  line-height: 2em;
+}
+
+h2 {
+  font-size: var(--font-sz-xl);
+  line-height: 1.2em;
+}
+
+h3 {
+  font-size: var(--font-sz-l);
+}
+
+p {
+  font-family: var(--font-text);
+  font-size: var(--font-sz-m);
+  text-shadow: 0px 0px 8px var(--color-black);
+  text-transform: none;
+  text-align: justify;
+  text-align-last: left;
+  line-height: 1.2em;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--color-primary);
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: var(--font-sz-xl);
+  }
+
+  h2 {
+    font-size: var(--font-sz-l);
+  }
+
+  p {
+    font-size: var(--font-sz-sm);
+  }
+}

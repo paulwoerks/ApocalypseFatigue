@@ -1,0 +1,16 @@
+.notfound .center {
+    position: absolute;
+    /* oder fixed */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.notfound span {
+    color: var(--color-black);
+}
+
+.notfound .btn {
+    color: var(--color-primary);
+}

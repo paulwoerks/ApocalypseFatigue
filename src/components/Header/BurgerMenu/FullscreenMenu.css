@@ -1,0 +1,100 @@
+.fullscreen-menu {
+    position: fixed;
+    inset: 0;
+    background: var(--bg-color);
+    z-index: 999;
+}
+
+h2 {
+    color: var(--color-primary);
+}
+
+.fullscreen-menu-content {
+    display: flex;
+    height: 100%;
+    /* Wichtig, damit Kinder vertikal zentriert werden können */
+}
+
+.fullscreen-menu-left,
+.fullscreen-menu-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* vertikal zentriert */
+}
+
+.fullscreen-menu-left {
+    flex: 1;
+    /* 1 Teil */
+    align-items: flex-start;
+}
+
+.fullscreen-menu-right {
+    flex: 2;
+    /* 2 Teile */
+    align-items: flex-end;
+}
+
+.fullscreen-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    /* damit die Linie über die ganze Breite geht */
+}
+
+.fullscreen-menu li {
+    margin: 0;
+}
+
+.fullscreen-menu li {
+    border-bottom: 1px solid var(--text-color);
+}
+
+.fullscreen-menu li:first-child {
+    border-top: 1px solid var(--text-color);
+}
+
+.fullscreen-menu a {
+    font-size: 2.5rem;
+    color: var(--color-black);
+    text-decoration: none;
+    font-weight: 700;
+
+    display: flex;
+    /* Inhalt horizontal aufteilen */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    /* Abstand nach oben/unten */
+}
+
+.fullscreen-menu a:hover {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.fullscreen-menu a:focus {
+    color: var(--color-primary);
+    outline: none;
+}
+
+@media (max-width: 768px) {
+    .fullscreen-menu-content {
+        flex-direction: column;
+        align-items: stretch;
+        /* ggf. anpassen */
+    }
+
+    .fullscreen-menu-left,
+    .fullscreen-menu-right {
+        flex: none;
+        /* flex-grow deaktivieren */
+        width: 100%;
+        /* volle Breite */
+        align-items: flex-start;
+        /* Links bündig */
+        margin-bottom: 1rem;
+        /* Abstand zwischen den Blöcken */
+    }
+}

@@ -1,0 +1,22 @@
+.sidecar {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    /* horizontal mittig */
+    align-items: center;
+    /* sicherstellen, dass es über dem Content liegt */
+    z-index: 1000;
+}
+
+.sidecar--left {
+    left: 0;
+    /* wird durch inline-style überschrieben (offset) */
+}
+
+.sidecar--right {
+    right: 0;
+    /* wird durch inline-style überschrieben (offset) */
+}

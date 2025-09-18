@@ -1,0 +1,31 @@
+.credits table {
+    height: auto;
+    /* nur so hoch wie Inhalt */
+    margin: auto 0;
+    /* optional: zentriert vertikal */
+    table-layout: fixed;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.credits td {
+    padding: 10px 0;
+}
+
+.credits .role,
+.credits .name {
+    width: 50%;
+    /* beide Spalten gleich breit */
+}
+
+.credits .role {
+    text-align: right;
+    padding-right: 5px;
+    white-space: nowrap;
+    /* verhindert Zeilenumbruch */
+}
+
+.credits .name {
+    padding-left: 5px;
+    text-align: left;
+}
