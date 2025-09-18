@@ -13,14 +13,13 @@ export default function Navbar() {
 
   const links = [
     { to: Routes.EXHIBITION, label: t("nav.exhibition") },
-    { to: Routes.TICKETS, label: t("nav.cta")},
-    { to: Routes.CONTACT, label: t("nav.contact") },
+    { to: "https://www.eventbrite.de/cc/bea-brucker-apocalypse-fatigue-erschopfung-4518003", label: t("nav.cta")},
   ];
 
   return (
     <nav>
       <div className="contact-link">
-        <Link to={Routes.CONTACT}>{t("nav.cta")}</Link>
+        <Link to="https://www.eventbrite.de/cc/bea-brucker-apocalypse-fatigue-erschopfung-4518003">{t("nav.cta")}</Link>
       </div>
 
       {/* BurgerMenu nutzt jetzt nur noch Props */}

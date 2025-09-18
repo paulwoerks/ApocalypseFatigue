@@ -22,8 +22,8 @@
 
 .fullpage-section .content {
     margin: 0;
-    padding: 60px 25px;
-    max-width: 1050px;
+    padding: 90px 25px;
+    max-width: var(--content-big);
 }
 
 .fullpage-container>.fullpage-section {

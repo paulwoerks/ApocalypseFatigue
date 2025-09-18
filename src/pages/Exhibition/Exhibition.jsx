@@ -1,10 +1,7 @@
 import { useSectionObserver } from '@/hooks/useSectionObserver.jsx';
 import FullpageContainer from '@/components/Fullpage/FullpageContainer.jsx';
-import FullpageSection from '@/components/Fullpage/FullpageSection.jsx';
 import Sidecar from '@/components/Sidecar/Sidecar.jsx';
 import DotNavigation from '@/components/Sidecar/DotNavigation.jsx';
-import makeof_00 from '@/assets/makeof_00.webp';
-import makeof_01 from '@/assets/makeof_01.webp';
 import './Exhibition.css';
 
 import Intro from './Slides/Intro';

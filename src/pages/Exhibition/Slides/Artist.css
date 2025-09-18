@@ -15,3 +15,10 @@
     /* Bild füllt den Container wie cover */
     display: block;
 }
+
+/* Mobile */
+@media (max-width: 768px) {
+    .artist .l-grid-item--image img {
+        display: none;
+    }
+}

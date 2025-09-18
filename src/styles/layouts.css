@@ -6,7 +6,7 @@
 
 .l-grid {
     display: grid;
-    max-width: 1050px;
+    max-width: var(--content-big);
     gap: 1rem;
     height: 100%;
 }
@@ -36,10 +36,6 @@
 }
 
 .l-grid-item {
-    display: flex;
-    flex-direction: column;
-    /* 👈 makes children stack vertically */
-    align-items: flex-start;
     /* left-align the text */
     justify-content: center;
     /* center vertically inside the grid cell */
@@ -53,7 +49,6 @@
     /* vertikal zentrieren */
     align-items: center;
     /* horizontal zentrieren */
-    height: 100%;
     /* damit es die volle Höhe des Containers einnimmt */
     text-align: center;
     /* optional, wenn Text zentriert werden soll */
@@ -65,9 +60,9 @@
     /* falls du mehrere Elemente hast */
     justify-content: flex-end;
     /* alles nach unten schieben */
-    height: 100%;
     /* damit es die volle Höhe des Grid-Items einnimmt */
     padding-bottom: 60px;
+    padding-bottom: var(--footer-height);
 }
 
 .l-grid-item--media {

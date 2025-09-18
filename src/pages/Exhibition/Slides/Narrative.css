@@ -15,3 +15,13 @@
     /* Bild füllt den Container wie cover */
     display: block;
 }
+
+@media (max-width: 768px) {
+    .narrative .l-grid-item--image img {
+        display: none;
+    }
+
+    .narrative .l-grid-item {
+        height: 0px;
+    }
+}

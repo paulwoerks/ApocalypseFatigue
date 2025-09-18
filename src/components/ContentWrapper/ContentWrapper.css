@@ -1,26 +1,21 @@
 .content {
     width: 100%;
-    max-width: 1050px;
+    max-width: var(--content-big);
     box-sizing: border-box;
     margin: 0 auto;
-    /* zentriert horizontal */
     padding: 0 25px;
-
     height: 100%;
-    /* füllt Section */
     display: flex;
-    /* für vertikale Ausrichtung */
     flex-direction: column;
     justify-content: center;
-    /* zentriert innerhalb Section */
 }
 
 .content--big {
-    max-width: 1050px;
+    max-width: var(--content-big);
 }
 
 .content--small {
-    max-width: 600px;
+    max-width: var(--content-small);
 }
 
 @media (max-width: 768px) {

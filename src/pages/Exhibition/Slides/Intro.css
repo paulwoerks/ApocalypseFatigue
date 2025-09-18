@@ -49,16 +49,15 @@ p {
     height: auto;
 }
 
-/* Mobile / Umbruch */
+/* Mobile */
 @media (max-width: 768px) {
     .intro h1 {
-        font-size: 4em;
+        font-size: 3em;
     }
 
     .intro .l-grid--3 {
         flex-direction: column;
         align-items: center;
-        /* zentriert die Grid-Items horizontal */
         margin: 0;
         gap: 10px;
         justify-content: center;
@@ -67,14 +66,12 @@ p {
     .intro .l-grid--3 .l-grid-item--bottom {
         width: 100%;
         text-align: center;
-        /* zentriert alle Texte, auch <p> */
         align-items: center;
-        /* zentriert die Flex-Kinder horizontal */
         padding: 0;
     }
 
     .intro h2,
     .intro p {
-        margin: 5px 0;
+        text-align-last: center;
     }
 }

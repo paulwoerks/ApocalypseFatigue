@@ -34,6 +34,8 @@
   --font-wght-bold: 700;
 
   /* Sizes */
+  --content-big: 1050px;
+  --content-small: 600px;
   --header-height: 60px;
   --footer-height: 60px;
 }
@@ -147,6 +149,11 @@ select {
 }
 
 @media (max-width: 768px) {
+  :root {
+    --header-height: 40px;
+    --footer-height: 40px;
+  }
+
   h1 {
     font-size: var(--font-sz-xl);
   }
