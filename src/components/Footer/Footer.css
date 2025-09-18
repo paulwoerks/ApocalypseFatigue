@@ -64,14 +64,8 @@ footer svg:hover {
     }
 
     /* Footer Credit ausblenden */
-    .footer-credit {
-        display: none;
-    }
-
-    /* Social Icons nach links */
     .footer-socials {
-        justify-self: start;
-        gap: 15px;
+        display: none;
     }
 
     /* Links bleiben rechts */

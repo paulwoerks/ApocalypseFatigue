@@ -13,9 +13,11 @@ const Process = forwardRef((props, ref) => {
               <div className="l-grid-item">
               </div>
               <div className="l-grid-item">
-                <p>The impacts of the climate catastrophe are enormous: floods, heatwaves, and mass extinction are threatening the foundations of our existence. Yet despite all the information and horrifying reports about the looming ecological collapse, the climate emergency seems to be a low priority in most people’s daily lives.
+                <h2>Bio Design in Practice</h2>
+                <p>Eutrophication, the excessive accumulation of nutrients in water, leads to harmful algal blooms and oxygen-poor dead zones. Industrial agriculture and the fashion industry contribute to these hypoxic zones, highlighting the need for new sustainable fashion systems.
 <br/><br/>
-We are collectively experiencing apocalypse fatigue, a deep psychological and societal exhaustion that blinds us to the essential interconnections between human life and microorganisms. Apocalypse Fatigue explores the shared states of exhaustion between humans and nature in the Capitalocene.</p>
+Since 2019, during her MA at the Royal College of Art, Bea Brücker has developed algae-based biomaterials, exploring how fashion can aid bioremediation and local production. Certain macroalgae absorb nitrogen and phosphorus, mitigating eutrophication. Brücker transforms them into compostable materials for handcrafted fashion prototypes, demonstrating climate-positive, post-capitalist biodesign with decentralized production.
+</p>
               </div>
     </FullpageSection>
   );

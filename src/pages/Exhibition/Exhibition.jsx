@@ -29,8 +29,8 @@ export default function Projects() {
           <Intro ref={(el) => (sectionRefs.current[0] = el)}/>
           <Credits ref={(el) => (sectionRefs.current[1] = el)}/>
           <Artist ref={(el) => (sectionRefs.current[2] = el)}/>
-          <Narrative ref={(el) => (sectionRefs.current[3] = el)}/>
-          <Teaser ref={(el) => (sectionRefs.current[4] = el)}/>
+                      <Teaser ref={(el) => (sectionRefs.current[3] = el)}/>
+          <Narrative ref={(el) => (sectionRefs.current[4] = el)}/>
           <Corals ref={(el) => (sectionRefs.current[5] = el)}/>
           <Algas ref={(el) => (sectionRefs.current[6] = el)}/>
           <Bioluminescence ref={(el) => (sectionRefs.current[7] = el)}/>

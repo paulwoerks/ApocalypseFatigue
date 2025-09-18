@@ -20,14 +20,6 @@ p {
     margin: 5px 0;
 }
 
-.intro a {
-    text-decoration: none;
-}
-
-.intro a:hover {
-    text-decoration: none;
-}
-
 /* Grid am unteren Rand nur in Intro */
 .intro .l-grid--3 {
     display: flex;
@@ -35,7 +27,6 @@ p {
     /* optional: Abstand zwischen Items */
     align-items: flex-end;
     /* alles unten ausrichten */
-    width: 100%;
     margin-top: auto;
     /* schiebt das Grid ans Ende */
 }

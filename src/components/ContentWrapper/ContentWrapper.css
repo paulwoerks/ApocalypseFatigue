@@ -1,6 +1,5 @@
 .content {
     width: 100%;
-    max-width: var(--content-big);
     box-sizing: border-box;
     margin: 0 auto;
     padding: 0 25px;

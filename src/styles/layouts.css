@@ -6,7 +6,6 @@
 
 .l-grid {
     display: grid;
-    max-width: var(--content-big);
     gap: 1rem;
     height: 100%;
 }
@@ -14,31 +13,29 @@
 .l-grid--1 {
     grid-template-columns: 1fr;
     display: grid;
-    max-width: 1050px;
     gap: 1rem;
-    height: 100%;
-
 }
 
 .l-grid--2 {
     grid-template-columns: 1fr 1fr;
     display: grid;
-    max-width: 1050px;
     gap: 1rem;
 }
 
 .l-grid--3 {
     grid-template-columns: repeat(3, 1fr);
     display: grid;
-    max-width: 1050px;
     gap: 1rem;
-    height: 100%;
 }
 
 .l-grid-item {
     /* left-align the text */
     justify-content: center;
     /* center vertically inside the grid cell */
+    display: flex;
+    flex-direction: column;
+    /* 👈 makes children stack vertically */
+    align-items: flex-start;
 }
 
 .l-grid-item--center {
@@ -60,9 +57,8 @@
     /* falls du mehrere Elemente hast */
     justify-content: flex-end;
     /* alles nach unten schieben */
-    /* damit es die volle Höhe des Grid-Items einnimmt */
-    padding-bottom: 60px;
-    padding-bottom: var(--footer-height);
+    padding-top: 90px;
+    padding-bottom: 90px;
 }
 
 .l-grid-item--media {

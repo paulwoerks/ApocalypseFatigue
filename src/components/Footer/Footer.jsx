@@ -10,24 +10,9 @@ export default function Footer() {
   return (
     <footer>
       <div className="footer-inner">
-        <span className="footer-credit">© Website by Paul Woerner {new Date().getFullYear()}</span>
+        <span className="footer-credit"><Link to="https://www.google.com/maps/search/?api=1&query=Große+Bleichen+21,+Hamburg">
+        FABRIC - Future Fashion Lab<br/>Große Bleichen 21, 20354 Hamburg</Link></span>
         <div className="footer-socials">
-        <a href="https://github.com/paulwoerks"
-        aria-label="GitHub"
-        target="_blank"
-        rel="noopener noreferrer">
-          <Icon name="github" />
-        </a>
-
-        <a href="https://linkedin.com/in/paul-woerner-470b6b202"
-        aria-label="LinkedIn"
-        target="_blank"
-        rel="noopener noreferrer">
-          <Icon name="linkedin" />
-        </a>
-        <Link to={Routes.CONTACT}>
-        <Icon name="contact" />
-        </Link>
         </div>
         <div className="footer-links">
         <Link to={Routes.LEGALNOTICE}>{t("nav.legalnotice")}</Link>
